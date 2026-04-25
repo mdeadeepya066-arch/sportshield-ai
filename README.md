@@ -1,20 +1,42 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🛡️ SportShield AI
 
-# Run and deploy your AI Studio app
+SportShield AI is a web-based platform that helps detect unauthorized usage of sports media across online platforms in real time.
 
-This contains everything you need to run your app locally.
+## 🚀 Live Demo
+https://sportshield-ai-2.vercel.app/
 
-View your app in AI Studio: https://ai.studio/apps/b37b69f2-263a-4564-bc23-345cb8fa8257
+---
 
-## Run Locally
+## 🎯 Problem
+Sports content is widely reused online without control, leading to revenue loss and lack of ownership visibility.
 
-**Prerequisites:**  Node.js
+---
 
+## 💡 Solution
+SportShield AI analyzes uploaded content and detects similar media using real-time API integration and AI-based similarity scoring.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+---
+
+## ⚙️ Features
+- Real-time YouTube content detection  
+- Similarity scoring system  
+- Classification (Unauthorized / Modified / Safe)  
+- Risk level analysis (High / Medium / Low)  
+- “Why Flagged” explanations  
+- Interactive dashboard  
+
+---
+
+## 🛠️ Tech Stack
+- React + Vite  
+- TypeScript  
+- YouTube Data API v3  
+- Vercel (Deployment)  
+
+---
+
+## ▶️ Run Locally
+
+```bash
+npm install
+npm run dev
